@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      const savedTheme = localStorage.getItem('color-scheme');
+      if (savedTheme === 'light' || savedTheme === 'dark') {
+        document.querySelector('meta[name="color-scheme"]').content = savedTheme;
+      }
+    } catch {}
+  </script>
+  <title>PRATEEK.DEV — Prateek Kumar Gupta</title>
+  <meta name="description" content="Developer profile hub of Prateek Kumar Gupta — direct links to CareerCraft, NITJ Vortex, GitHub, LinkedIn, LeetCode, X, and Instagram.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Happy+Monkey&family=IBM+Plex+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=Kameron:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <div class="spotlight-layer" aria-hidden="true"></div>
+  <a href="#main-content" class="skip-link visually-hidden">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#top" class="brand" aria-label="Prateek Kumar Gupta — Back to top">
+        <span class="brand-wordmark">PRATEEK.DEV</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <ul role="list">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#stats">Stats</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-square-btn jump-btn" command="show-modal" commandfor="command-dialog" id="open-palette-btn" aria-label="Open quick jump palette (Ctrl+K)">
+          <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <span class="jump-label">Jump</span>
+          <kbd class="kbd hide-mobile">Ctrl K</kbd>
+        </button>
+
+        <button type="button" class="icon-square-btn theme-btn" id="theme-toggle" aria-label="Switch color theme">
+          <span class="theme-icon-to-dark" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+          </span>
+          <span class="theme-icon-to-light" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+          </span>
+          <span class="visually-hidden theme-label-to-dark">Switch to dark theme</span>
+          <span class="visually-hidden theme-label-to-light">Switch to light theme</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <div id="top" class="page-shell">
+      <!-- HERO / ABOUT -->
+      <section id="about" class="editorial-section reveal-block" aria-labelledby="about-heading">
+        <div class="section-title-wrap">
+          <h2 id="about-heading" class="section-title">ABOUT</h2>
+          <div class="double-underline" aria-hidden="true">
+            <span class="line-top"></span>
+            <span class="line-bottom"></span>
+          </div>
+        </div>
+
+        <div class="hero-top-row">
+          <div class="hero-title-group">
+            <div class="status-badge">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              <span class="mono">NIT Jalandhar &middot; CSE</span>
+            </div>
+            <h1 class="hero-name">Prateek Kumar Gupta</h1>
+            <p class="hero-subtitle">Full-Stack Developer, GenAI Builder &amp; Problem Solver</p>
+          </div>
+
+          <ul class="social-halo-row" role="list" aria-label="Direct profile links">
+            <li>
+              <a href="https://github.com/prateek-kumar-gupta" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+                <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.04c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.31 3.5 1 .11-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.82.58A12 12 0 0 0 12 .5Z"/></svg>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.linkedin.com/in/prateek-kumar-gupta-/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+                <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/></svg>
+              </a>
+            </li>
+            <li>
+              <a href="https://leetcode.com/u/prateekkumargupta6/" target="_blank" rel="noopener noreferrer" aria-label="LeetCode profile">
+                <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 13h7.5"/><path d="M9.424 7.268 13.5 3.192"/><path d="m16.713 16.713-3.213 3.213a4.5 4.5 0 0 1-6.364 0l-2.828-2.828a4.5 4.5 0 0 1 0-6.364l5.116-5.116a4.5 4.5 0 0 1 6.364 0l.925.925"/></svg>
+              </a>
+            </li>
+            <li>
+              <a href="https://x.com/prateek__000" target="_blank" rel="noopener noreferrer" aria-label="X Twitter profile">
+                <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.instagram.com/prateek.garg_/" target="_blank" rel="noopener noreferrer" aria-label="Instagram profile">
+                <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="20" x="2" y="2" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+              </a>
+            </li>
+            <li>
+              <a href="https://career-craft-gamma-six.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="CareerCraft web app">
+                <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l1.9 5.8a2 2 0 0 0 1.3 1.3L21 12l-5.8 1.9a2 2 0 0 0-1.3 1.3L12 21l-1.9-5.8a2 2 0 0 0-1.3-1.3L3 12l5.8-1.9a2 2 0 0 0 1.3-1.3Z"/></svg>
+              </a>
+            </li>
+            <li>
+              <a href="https://nitj-vortex-pink.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="NITJ Vortex web app">
+                <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <p class="hero-bio">
+          I build full-stack web apps, GenAI developer tools, and fast software systems using React, Next.js, Node.js, Python, and C++. Every profile, social handle, and live project lives right here.
+        </p>
+
+        <hr class="hairline-rule">
+
+        <div class="hero-cta-bar">
+          <a href="https://career-craft-gamma-six.vercel.app/" target="_blank" rel="noopener noreferrer" class="sharp-btn sharp-btn-solid">
+            <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l1.9 5.8a2 2 0 0 0 1.3 1.3L21 12l-5.8 1.9a2 2 0 0 0-1.3 1.3L12 21l-1.9-5.8a2 2 0 0 0-1.3-1.3L3 12l5.8-1.9a2 2 0 0 0 1.3-1.3Z"/></svg>
+            <span>Launch CareerCraft</span>
+          </a>
+          <a href="https://nitj-vortex-pink.vercel.app/" target="_blank" rel="noopener noreferrer" class="sharp-btn sharp-btn-outline">
+            <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            <span>Visit NITJ Vortex</span>
+          </a>
+          <a href="https://github.com/prateek-kumar-gupta" target="_blank" rel="noopener noreferrer" class="sharp-btn sharp-btn-outline">
+            <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.04c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.31 3.5 1 .11-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.82.58A12 12 0 0 0 12 .5Z"/></svg>
+            <span>GitHub Profile</span>
+          </a>
+        </div>
+
+        <div class="three-col-strip" aria-label="Quick overview">
+          <div class="strip-col">
+            <h3>Interests</h3>
+            <ul role="list">
+              <li>&bull; Full-Stack Web Dev</li>
+              <li>&bull; GenAI &amp; Systems</li>
+              <li>&bull; DSA &amp; Machine Learning</li>
+            </ul>
+          </div>
+          <div class="strip-col">
+            <h3>Clubs</h3>
+            <ul role="list">
+              <li>&bull; Vortex</li>
+              <li>&bull; Think India</li>
+              <li>&bull; Cyber Security</li>
+            </ul>
+          </div>
+          <div class="strip-col">
+            <h3>Currently</h3>
+            <ul role="list">
+              <li>&rarr; Practicing DSA</li>
+              <li>&rarr; Learning ML</li>
+              <li>&rarr; Building Web Apps</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- TECH STACK (HORIZONTAL RULED ROWS) -->
+      <section id="skills" class="editorial-section reveal-block" aria-labelledby="skills-heading">
+        <div class="section-title-wrap">
+          <h2 id="skills-heading" class="section-title">SKILLS</h2>
+          <div class="double-underline" aria-hidden="true">
+            <span class="line-top"></span>
+            <span class="line-bottom"></span>
+          </div>
+        </div>
+
+        <div class="stack-rows">
+          <div class="stack-row">
+            <h3 class="stack-cat">Languages</h3>
+            <ul class="stack-badges" role="list">
+              <li class="stack-badge">C++</li>
+              <li class="stack-badge">C</li>
+              <li class="stack-badge">Python</li>
+              <li class="stack-badge">JavaScript</li>
+              <li class="stack-badge">TypeScript</li>
+              <li class="stack-badge">HTML5</li>
+              <li class="stack-badge">CSS3 / SCSS</li>
+            </ul>
+          </div>
+
+          <div class="stack-row">
+            <h3 class="stack-cat">Frontend</h3>
+            <ul class="stack-badges" role="list">
+              <li class="stack-badge">React</li>
+              <li class="stack-badge">Next.js</li>
+              <li class="stack-badge">Vite</li>
+              <li class="stack-badge">React Router</li>
+              <li class="stack-badge">Responsive CSS</li>
+            </ul>
+          </div>
+
+          <div class="stack-row">
+            <h3 class="stack-cat">Backend &amp; DB</h3>
+            <ul class="stack-badges" role="list">
+              <li class="stack-badge">Node.js</li>
+              <li class="stack-badge">Express.js</li>
+              <li class="stack-badge">MongoDB</li>
+              <li class="stack-badge">Mongoose</li>
+              <li class="stack-badge">JWT &amp; OTP Auth</li>
+              <li class="stack-badge">Firebase Auth</li>
+            </ul>
+          </div>
+
+          <div class="stack-row">
+            <h3 class="stack-cat">AI &amp; Data</h3>
+            <ul class="stack-badges" role="list">
+              <li class="stack-badge">Google Gemini SDK</li>
+              <li class="stack-badge">AI Embeddings</li>
+              <li class="stack-badge">Streamlit</li>
+              <li class="stack-badge">Pandas</li>
+              <li class="stack-badge">Seaborn</li>
+            </ul>
+          </div>
+
+          <div class="stack-row">
+            <h3 class="stack-cat">Tools &amp; Systems</h3>
+            <ul class="stack-badges" role="list">
+              <li class="stack-badge">Git &amp; GitHub</li>
+              <li class="stack-badge">Linux</li>
+              <li class="stack-badge">CMake</li>
+              <li class="stack-badge">Vercel</li>
+              <li class="stack-badge">Photoshop</li>
+              <li class="stack-badge">Unreal Engine</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS (2-COLUMN COMPARTMENTALIZED CARDS + FILTER TABS) -->
+      <section id="projects" class="editorial-section reveal-block" aria-labelledby="projects-heading">
+        <div class="section-head-row">
+          <div class="section-title-wrap">
+            <h2 id="projects-heading" class="section-title">PROJECTS</h2>
+            <div class="double-underline" aria-hidden="true">
+              <span class="line-top"></span>
+              <span class="line-bottom"></span>
+            </div>
+          </div>
+
+          <div class="tabs-bar" role="tablist" aria-label="Filter projects by category">
+            <button type="button" role="tab" aria-selected="true" tabindex="0" data-filter="all">All (5)</button>
+            <button type="button" role="tab" aria-selected="false" tabindex="-1" data-filter="fullstack">Full-Stack &amp; AI</button>
+            <button type="button" role="tab" aria-selected="false" tabindex="-1" data-filter="web">Frontend</button>
+            <button type="button" role="tab" aria-selected="false" tabindex="-1" data-filter="systems">Python &amp; C++</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid" role="region" aria-live="polite" aria-label="Filtered projects">
+          <article class="project-box" data-category="fullstack">
+            <div class="project-preview preview-craft" aria-hidden="true">
+              <div class="preview-chip mono">MERN + GEMINI AI</div>
+              <div class="preview-title-art">CareerCraft</div>
+              <div class="preview-lines">
+                <span></span><span></span><span></span>
+              </div>
+            </div>
+            <div class="project-content">
+              <div class="project-title-bar">
+                <h3>CareerCraft</h3>
+                <div class="project-icon-actions">
+                  <a href="https://github.com/prateek-kumar-gupta/genai-resume-builder" target="_blank" rel="noopener noreferrer" aria-label="CareerCraft GitHub">
+                    <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.04c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.31 3.5 1 .11-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.82.58A12 12 0 0 0 12 .5Z"/></svg>
+                  </a>
+                  <a href="https://career-craft-gamma-six.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Open CareerCraft live web app">
+                    <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                  </a>
+                  <button type="button" class="inspect-chip inspect-btn" data-project="careercraft">Inspect</button>
+                </div>
+              </div>
+              <ul class="mini-stack" role="list">
+                <li>React</li><li>Node.js</li><li>MongoDB</li><li>Gemini AI</li><li>Firebase</li>
+              </ul>
+              <p>AI-powered career platform that parses uploaded documents against target job descriptions via Gemini to generate tailored interview prep strategies.</p>
+            </div>
+          </article>
+
+          <article class="project-box" data-category="web">
+            <div class="project-preview preview-vortex" aria-hidden="true">
+              <div class="preview-chip mono">NITJ ESPORTS</div>
+              <div class="preview-title-art">VORTEX</div>
+              <div class="preview-lines">
+                <span></span><span></span><span></span>
+              </div>
+            </div>
+            <div class="project-content">
+              <div class="project-title-bar">
+                <h3>NITJ Vortex</h3>
+                <div class="project-icon-actions">
+                  <a href="https://github.com/prateek-kumar-gupta/nitj-vortex" target="_blank" rel="noopener noreferrer" aria-label="NITJ Vortex GitHub">
+                    <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.04c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.31 3.5 1 .11-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.82.58A12 12 0 0 0 12 .5Z"/></svg>
+                  </a>
+                  <a href="https://nitj-vortex-pink.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Open NITJ Vortex live website">
+                    <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                  </a>
+                  <button type="button" class="inspect-chip inspect-btn" data-project="vortex">Inspect</button>
+                </div>
+              </div>
+              <ul class="mini-stack" role="list">
+                <li>JavaScript</li><li>React</li><li>Vite</li><li>CSS3</li>
+              </ul>
+              <p>Official site for NIT Jalandhar&rsquo;s Esports Club &mdash; tournaments, gaming events, watch parties, and campus gaming culture.</p>
+            </div>
+          </article>
+
+          <article class="project-box" data-category="fullstack">
+            <div class="project-preview preview-word" aria-hidden="true">
+              <div class="preview-chip mono">AI EMBEDDINGS</div>
+              <div class="preview-title-art">Word Game</div>
+              <div class="preview-lines">
+                <span></span><span></span><span></span>
+              </div>
+            </div>
+            <div class="project-content">
+              <div class="project-title-bar">
+                <h3>Semantic Word Game</h3>
+                <div class="project-icon-actions">
+                  <a href="https://github.com/prateek-kumar-gupta/WORD-GUESSING" target="_blank" rel="noopener noreferrer" aria-label="Word Guessing Game GitHub">
+                    <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.04c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.31 3.5 1 .11-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.82.58A12 12 0 0 0 12 .5Z"/></svg>
+                  </a>
+                  <button type="button" class="inspect-chip inspect-btn" data-project="wordguessing">Inspect</button>
+                </div>
+              </div>
+              <ul class="mini-stack" role="list">
+                <li>Python</li><li>Streamlit</li><li>Embeddings</li>
+              </ul>
+              <p>AI-powered word game ranking player guesses by real-world semantic similarity rather than spelling hints.</p>
+            </div>
+          </article>
+
+          <article class="project-box" data-category="systems">
+            <div class="project-preview preview-rnd" aria-hidden="true">
+              <div class="preview-chip mono">PYTHON ANALYTICS</div>
+              <div class="preview-title-art">R&amp;D Insights</div>
+              <div class="preview-lines">
+                <span></span><span></span><span></span>
+              </div>
+            </div>
+            <div class="project-content">
+              <div class="project-title-bar">
+                <h3>Faculty R&amp;D Insights</h3>
+                <div class="project-icon-actions">
+                  <a href="https://github.com/prateek-kumar-gupta/faculty-rnd-insights" target="_blank" rel="noopener noreferrer" aria-label="Faculty R&D Insights GitHub">
+                    <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.04c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.31 3.5 1 .11-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.82.58A12 12 0 0 0 12 .5Z"/></svg>
+                  </a>
+                  <button type="button" class="inspect-chip inspect-btn" data-project="facultyrnd">Inspect</button>
+                </div>
+              </div>
+              <ul class="mini-stack" role="list">
+                <li>Python</li><li>Pandas</li><li>Analytics</li>
+              </ul>
+              <p>Python analytics dashboard exploring faculty R&amp;D grants, funding agencies, research domains, and departmental output.</p>
+            </div>
+          </article>
+
+          <article class="project-box" data-category="systems">
+            <div class="project-preview preview-parking" aria-hidden="true">
+              <div class="preview-chip mono">C++ / CMAKE OOP</div>
+              <div class="preview-title-art">SmartPark++</div>
+              <div class="preview-lines">
+                <span></span><span></span><span></span>
+              </div>
+            </div>
+            <div class="project-content">
+              <div class="project-title-bar">
+                <h3>Smart Parking System</h3>
+                <div class="project-icon-actions">
+                  <a href="https://github.com/prateek-kumar-gupta/smart-parking-system-oops" target="_blank" rel="noopener noreferrer" aria-label="Smart Car Parking System GitHub">
+                    <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.04c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.31 3.5 1 .11-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.82.58A12 12 0 0 0 12 .5Z"/></svg>
+                  </a>
+                  <button type="button" class="inspect-chip inspect-btn" data-project="parking">Inspect</button>
+                </div>
+              </div>
+              <ul class="mini-stack" role="list">
+                <li>C++</li><li>OOP</li><li>CMake</li>
+              </ul>
+              <p>Modular C++ OOP simulation handling vehicle entry/exit, smart slot allocation, and real-time availability tracking.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- CODING STATS IMPORTED FROM LEETCODE PROFILE -->
+      <section id="stats" class="editorial-section reveal-block" aria-labelledby="stats-heading">
+        <div class="section-title-wrap">
+          <h2 id="stats-heading" class="section-title">CODING STATS</h2>
+          <div class="double-underline" aria-hidden="true">
+            <span class="line-top"></span>
+            <span class="line-bottom"></span>
+          </div>
+        </div>
+
+        <article class="bento-card">
+          <div class="bento-header">
+            <a href="https://leetcode.com/u/prateekkumargupta6/" target="_blank" rel="noopener noreferrer" class="bento-brand-link">
+              <span class="bento-icon-box" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 13h7.5"/><path d="M9.424 7.268 13.5 3.192"/><path d="m16.713 16.713-3.213 3.213a4.5 4.5 0 0 1-6.364 0l-2.828-2.828a4.5 4.5 0 0 1 0-6.364l5.116-5.116a4.5 4.5 0 0 1 6.364 0l.925.925"/></svg>
+              </span>
+              <div>
+                <h3>LeetCode</h3>
+                <p class="mono">@prateekkumargupta6</p>
+              </div>
+            </a>
+            <a href="https://leetcode.com/u/prateekkumargupta6/" target="_blank" rel="noopener noreferrer" class="bento-pill">
+              <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 13h7.5"/><path d="M9.424 7.268 13.5 3.192"/><path d="m16.713 16.713-3.213 3.213a4.5 4.5 0 0 1-6.364 0l-2.828-2.828a4.5 4.5 0 0 1 0-6.364l5.116-5.116a4.5 4.5 0 0 1 6.364 0l.925.925"/></svg>
+              <span>LeetCode Profile</span>
+            </a>
+          </div>
+
+          <div class="pastel-grid-3">
+            <div class="pastel-tile tile-mint">
+              <span class="tile-val" id="lc-easy">78</span>
+              <span class="tile-key">Easy</span>
+            </div>
+            <div class="pastel-tile tile-amber">
+              <span class="tile-val" id="lc-medium">140</span>
+              <span class="tile-key">Medium</span>
+            </div>
+            <div class="pastel-tile tile-rose">
+              <span class="tile-val" id="lc-hard">22</span>
+              <span class="tile-key">Hard</span>
+            </div>
+          </div>
+
+          <hr class="bento-divider">
+
+          <div class="pastel-grid-2">
+            <div class="pastel-tile tile-sky">
+              <span class="tile-label">TOTAL SOLVED</span>
+              <span class="tile-val-sm tile-sky-text" id="lc-total">240</span>
+            </div>
+            <div class="pastel-tile tile-lavender">
+              <span class="tile-label">PRIMARY LANGUAGE</span>
+              <span class="tile-val-sm tile-lavender-text">C++</span>
+            </div>
+          </div>
+        </article>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="time-spent">
+        <span>Time Spent:</span>
+        <span class="time-counter" id="time-spent">0 sec</span>
+      </div>
+
+      <p class="footer-credit">Built by <strong>Prateek Kumar Gupta</strong></p>
+
+      <ul class="footer-socials" role="list" aria-label="Footer profile links">
+        <li>
+          <a href="https://career-craft-gamma-six.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="CareerCraft">
+            <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l1.9 5.8a2 2 0 0 0 1.3 1.3L21 12l-5.8 1.9a2 2 0 0 0-1.3 1.3L12 21l-1.9-5.8a2 2 0 0 0-1.3-1.3L3 12l5.8-1.9a2 2 0 0 0 1.3-1.3Z"/></svg>
+          </a>
+        </li>
+        <li>
+          <a href="https://nitj-vortex-pink.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="NITJ Vortex">
+            <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.instagram.com/prateek.garg_/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="20" x="2" y="2" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+          </a>
+        </li>
+        <li>
+          <a href="https://x.com/prateek__000" target="_blank" rel="noopener noreferrer" aria-label="X Twitter">
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.linkedin.com/in/prateek-kumar-gupta-/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/></svg>
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/prateek-kumar-gupta" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.04c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.31 3.5 1 .11-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.82.58A12 12 0 0 0 12 .5Z"/></svg>
+          </a>
+        </li>
+        <li>
+          <a href="https://leetcode.com/u/prateekkumargupta6/" target="_blank" rel="noopener noreferrer" aria-label="LeetCode">
+            <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 13h7.5"/><path d="M9.424 7.268 13.5 3.192"/><path d="m16.713 16.713-3.213 3.213a4.5 4.5 0 0 1-6.364 0l-2.828-2.828a4.5 4.5 0 0 1 0-6.364l5.116-5.116a4.5 4.5 0 0 1 6.364 0l.925.925"/></svg>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- NATIVE MODAL: PROJECT INSPECTOR -->
+  <dialog id="project-dialog" closedby="any" aria-labelledby="project-dialog-title">
+    <div class="dialog-shell">
+      <div class="dialog-header">
+        <div>
+          <p class="mono dialog-kicker" id="project-dialog-kicker">Architecture</p>
+          <h1 id="project-dialog-title">Project</h1>
+        </div>
+        <form method="dialog">
+          <button type="submit" class="icon-square-btn" aria-label="Close project details" autofocus>
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+          </button>
+        </form>
+      </div>
+      <div class="dialog-body" id="project-dialog-body"></div>
+      <div class="dialog-footer" id="project-dialog-footer"></div>
+    </div>
+  </dialog>
+
+  <!-- NATIVE MODAL: QUICK JUMP PALETTE -->
+  <dialog id="command-dialog" closedby="any" aria-labelledby="command-dialog-title">
+    <div class="dialog-shell">
+      <div class="dialog-header">
+        <div>
+          <p class="mono dialog-kicker">Quick Navigation</p>
+          <h1 id="command-dialog-title">Jump to Profile, App, or Section</h1>
+        </div>
+        <form method="dialog">
+          <button type="submit" class="icon-square-btn" aria-label="Close quick navigation">
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+          </button>
+        </form>
+      </div>
+      <div class="palette-search-wrap">
+        <label for="palette-input" class="visually-hidden">Filter links and actions</label>
+        <input id="palette-input" type="search" placeholder="Search CareerCraft, Vortex, LeetCode, GitHub, X, Instagram..." autocomplete="off" autofocus>
+      </div>
+      <ul id="palette-list" class="palette-list" role="list"></ul>
+    </div>
+  </dialog>
+</body>
+</html>

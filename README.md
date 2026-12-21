@@ -1,1 +1,20 @@
-# Prateek
+# PRATEEK.DEV — Interactive Profile & Link Hub
+
+Interactive developer profile hub for **Prateek Kumar Gupta**, built with semantic HTML5, modern CSS (`light-dark()`, Swiss-editorial grid + pastel bento stats), and vanilla JavaScript.
+
+## Profiles & Live Web Apps
+
+- **CareerCraft:** https://career-craft-gamma-six.vercel.app/
+- **NITJ Vortex:** https://nitj-vortex-pink.vercel.app/
+- **GitHub:** https://github.com/prateek-kumar-gupta
+- **LinkedIn:** https://www.linkedin.com/in/prateek-kumar-gupta-/
+- **LeetCode:** https://leetcode.com/u/prateekkumargupta6/
+- **X (Twitter):** https://x.com/prateek__000
+- **Instagram:** https://www.instagram.com/prateek.garg_/
+
+## Highlights
+
+- Dual Light (`#F4F4F0`) & Dark (`#101010` + overhead emerald spotlight) theme with `color-scheme` system detection and override persistence.
+- Clickable brand logo cards and icon links redirecting directly to every social profile and live web app.
+- Live coding stats imported from the LeetCode profile (`prateekkumargupta6`).
+- Filterable 2-column project grid with a native `<dialog>` architecture inspector, `Ctrl+K` / `Cmd+K` Quick Jump palette, and one-click `Copy All Links`.
