@@ -8,7 +8,7 @@ Interactive developer profile hub for **Prateek Kumar Gupta**, built with semant
 - **NITJ Vortex:** https://nitj-vortex-pink.vercel.app/
 - **GitHub:** https://github.com/prateek-kumar-gupta
 - **LinkedIn:** https://www.linkedin.com/in/prateek-kumar-gupta-/
-- **LeetCode:** https://leetcode.com/u/prateekkumargupta6/
+- **LeetCode:** https://leetcode.com/u/dev_prateek/
 - **X (Twitter):** https://x.com/prateek__000
 - **Instagram:** https://www.instagram.com/prateek.garg_/
 
@@ -16,5 +16,5 @@ Interactive developer profile hub for **Prateek Kumar Gupta**, built with semant
 
 - Dual Light (`#F4F4F0`) & Dark (`#101010` + overhead emerald spotlight) theme with `color-scheme` system detection and override persistence.
 - Clickable brand logo cards and icon links redirecting directly to every social profile and live web app.
-- Live coding stats imported from the LeetCode profile (`prateekkumargupta6`).
+- Live coding stats imported from the LeetCode profile (`dev_prateek`).
 - Filterable 2-column project grid with a native `<dialog>` architecture inspector, `Ctrl+K` / `Cmd+K` Quick Jump palette, and one-click `Copy All Links`.

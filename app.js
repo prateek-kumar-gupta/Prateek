@@ -71,7 +71,7 @@ const PALETTE_ITEMS = [
   { label: 'Visit NITJ Vortex (Live App)', meta: 'App', href: 'https://nitj-vortex-pink.vercel.app/' },
   { label: 'Open GitHub (prateek-kumar-gupta)', meta: 'Profile', href: 'https://github.com/prateek-kumar-gupta' },
   { label: 'Open LinkedIn Profile', meta: 'Profile', href: 'https://www.linkedin.com/in/prateek-kumar-gupta-/' },
-  { label: 'Open LeetCode (prateekkumargupta6)', meta: 'Profile', href: 'https://leetcode.com/u/prateekkumargupta6/' },
+  { label: 'Open LeetCode (dev_prateek)', meta: 'Profile', href: 'https://leetcode.com/u/dev_prateek/' },
   { label: 'Open X / Twitter (@prateek__000)', meta: 'Social', href: 'https://x.com/prateek__000' },
   { label: 'Open Instagram (@prateek.garg_)', meta: 'Social', href: 'https://www.instagram.com/prateek.garg_/' },
   { label: 'Jump to About', meta: 'Section', anchor: '#about' },
@@ -472,7 +472,7 @@ if (
   for (const el of blocks) observer.observe(el);
 }
 
-/* 9. Live LeetCode Stats Sync (from leetcode.com profile prateekkumargupta6) */
+/* 9. Live LeetCode Stats Sync (from leetcode.com profile dev_prateek) */
 async function syncLeetCodeStats() {
   const easyEl = document.getElementById('lc-easy');
   const medEl = document.getElementById('lc-medium');
@@ -483,7 +483,7 @@ async function syncLeetCodeStats() {
   const controller = new AbortController();
   const timeout = setTimeout(() => controller.abort(), 5000);
   try {
-    const res = await fetch('https://leetcode-api-faisalshohag.vercel.app/prateekkumargupta6', {
+    const res = await fetch('https://leetcode-api-faisalshohag.vercel.app/dev_prateek', {
       signal: controller.signal
     });
     if (!res.ok) return;
