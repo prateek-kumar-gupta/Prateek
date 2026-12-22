@@ -74,10 +74,12 @@ const PALETTE_ITEMS = [
   { label: 'Open LeetCode (dev_prateek)', meta: 'Profile', href: 'https://leetcode.com/u/dev_prateek/' },
   { label: 'Open X / Twitter (@prateek__000)', meta: 'Social', href: 'https://x.com/prateek__000' },
   { label: 'Open Instagram (@prateekg.dev)', meta: 'Social', href: 'https://www.instagram.com/prateekg.dev/' },
+  { label: 'Email (prateekkg.cs.24@nitj.ac.in)', meta: 'Email', href: 'mailto:prateekkg.cs.24@nitj.ac.in' },
   { label: 'Jump to About', meta: 'Section', anchor: '#about' },
   { label: 'Jump to Skills', meta: 'Section', anchor: '#skills' },
   { label: 'Jump to Projects', meta: 'Section', anchor: '#projects' },
   { label: 'Jump to Coding Stats', meta: 'Section', anchor: '#stats' },
+  { label: 'Jump to Contact', meta: 'Section', anchor: '#contact' },
   { label: 'Toggle Light / Dark Theme', meta: 'Action', action: () => toggleColorScheme() }
 ];
 

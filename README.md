@@ -11,6 +11,7 @@ Interactive developer profile hub for **Prateek Kumar Gupta**, built with semant
 - **LeetCode:** https://leetcode.com/u/dev_prateek/
 - **X (Twitter):** https://x.com/prateek__000
 - **Instagram:** https://www.instagram.com/prateekg.dev/
+- **Email:** prateekkg.cs.24@nitj.ac.in
 
 ## Highlights
 
