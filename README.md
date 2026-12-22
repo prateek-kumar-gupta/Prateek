@@ -1,4 +1,4 @@
-# PRATEEK.DEV — Interactive Profile & Link Hub
+# PRATEEKKG.DEV — Interactive Profile & Link Hub
 
 Interactive developer profile hub for **Prateek Kumar Gupta**, built with semantic HTML5, modern CSS (`light-dark()`, Swiss-editorial grid + pastel bento stats), and vanilla JavaScript.
 
@@ -6,11 +6,11 @@ Interactive developer profile hub for **Prateek Kumar Gupta**, built with semant
 
 - **CareerCraft:** https://career-craft-gamma-six.vercel.app/
 - **NITJ Vortex:** https://nitj-vortex-pink.vercel.app/
-- **GitHub:** https://github.com/prateek-kumar-gupta
+- **GitHub:** https://github.com/prateekgdev
 - **LinkedIn:** https://www.linkedin.com/in/prateek-kumar-gupta-/
 - **LeetCode:** https://leetcode.com/u/dev_prateek/
 - **X (Twitter):** https://x.com/prateek__000
-- **Instagram:** https://www.instagram.com/prateek.garg_/
+- **Instagram:** https://www.instagram.com/prateekg.dev/
 
 ## Highlights
 
