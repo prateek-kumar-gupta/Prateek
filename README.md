@@ -6,6 +6,7 @@ Interactive developer profile hub for **Prateek Kumar Gupta**, built with semant
 
 - **CareerCraft:** https://career-craft-gamma-six.vercel.app/
 - **NITJ Vortex:** https://nitj-vortex-pink.vercel.app/
+- **Semantic Word Game:** https://word-guessing-game9.streamlit.app/
 - **GitHub:** https://github.com/prateekkgdev
 - **LinkedIn:** https://www.linkedin.com/in/prateekdev/
 - **LeetCode:** https://leetcode.com/u/dev_prateek/

@@ -38,6 +38,7 @@ const PROJECTS = {
       'Hot/cold feedback loop with player-controlled pacing and zero forced resets.'
     ],
     stack: ['Python', 'Streamlit', 'AI Embeddings', 'NLP'],
+    liveUrl: 'https://word-guessing-game9.streamlit.app/',
     repoUrl: 'https://github.com/prateekkgdev/WORD-GUESSING'
   },
   facultyrnd: {
@@ -69,6 +70,7 @@ const PROJECTS = {
 const PALETTE_ITEMS = [
   { label: 'Launch CareerCraft (Live App)', meta: 'App', href: 'https://career-craft-gamma-six.vercel.app/' },
   { label: 'Visit NITJ Vortex (Live App)', meta: 'App', href: 'https://nitj-vortex-pink.vercel.app/' },
+  { label: 'Play Semantic Word Game (Live App)', meta: 'App', href: 'https://word-guessing-game9.streamlit.app/' },
   { label: 'Open GitHub (prateekkgdev)', meta: 'Profile', href: 'https://github.com/prateekkgdev' },
   { label: 'Open LinkedIn Profile', meta: 'Profile', href: 'https://www.linkedin.com/in/prateekdev/' },
   { label: 'Open LeetCode (dev_prateek)', meta: 'Profile', href: 'https://leetcode.com/u/dev_prateek/' },
