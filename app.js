@@ -70,7 +70,7 @@ const PALETTE_ITEMS = [
   { label: 'Launch CareerCraft (Live App)', meta: 'App', href: 'https://career-craft-gamma-six.vercel.app/' },
   { label: 'Visit NITJ Vortex (Live App)', meta: 'App', href: 'https://nitj-vortex-pink.vercel.app/' },
   { label: 'Open GitHub (prateekkgdev)', meta: 'Profile', href: 'https://github.com/prateekkgdev' },
-  { label: 'Open LinkedIn Profile', meta: 'Profile', href: 'https://www.linkedin.com/in/prateek-kumar-gupta-/' },
+  { label: 'Open LinkedIn Profile', meta: 'Profile', href: 'https://www.linkedin.com/in/prateekdev/' },
   { label: 'Open LeetCode (dev_prateek)', meta: 'Profile', href: 'https://leetcode.com/u/dev_prateek/' },
   { label: 'Open X / Twitter (@prateek__000)', meta: 'Social', href: 'https://x.com/prateek__000' },
   { label: 'Open Instagram (@prateekg.dev)', meta: 'Social', href: 'https://www.instagram.com/prateekg.dev/' },
