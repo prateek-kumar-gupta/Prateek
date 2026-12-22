@@ -12,7 +12,7 @@ const PROJECTS = {
     ],
     stack: ['React', 'Vite', 'SCSS', 'Node.js', 'Express', 'MongoDB', 'Firebase Auth', '@google/genai'],
     liveUrl: 'https://career-craft-gamma-six.vercel.app/',
-    repoUrl: 'https://github.com/prateekgdev/genai-resume-builder'
+    repoUrl: 'https://github.com/prateekkgdev/genai-resume-builder'
   },
   vortex: {
     kicker: 'Production Web Platform · NIT Jalandhar',
@@ -26,7 +26,7 @@ const PROJECTS = {
     ],
     stack: ['JavaScript', 'React', 'Vite', 'CSS3', 'Vercel'],
     liveUrl: 'https://nitj-vortex-pink.vercel.app/',
-    repoUrl: 'https://github.com/prateekgdev/nitj-vortex'
+    repoUrl: 'https://github.com/prateekkgdev/nitj-vortex'
   },
   wordguessing: {
     kicker: 'AI Semantic Game · Python & Streamlit',
@@ -38,7 +38,7 @@ const PROJECTS = {
       'Hot/cold feedback loop with player-controlled pacing and zero forced resets.'
     ],
     stack: ['Python', 'Streamlit', 'AI Embeddings', 'NLP'],
-    repoUrl: 'https://github.com/prateekgdev/WORD-GUESSING'
+    repoUrl: 'https://github.com/prateekkgdev/WORD-GUESSING'
   },
   facultyrnd: {
     kicker: 'Data Analytics Dashboard · Python',
@@ -50,7 +50,7 @@ const PROJECTS = {
       'Explores research domain trends across departments.'
     ],
     stack: ['Python', 'Pandas', 'Seaborn', 'Data Analytics'],
-    repoUrl: 'https://github.com/prateekgdev/faculty-rnd-insights'
+    repoUrl: 'https://github.com/prateekkgdev/faculty-rnd-insights'
   },
   parking: {
     kicker: 'Systems & OOP · C++ / CMake',
@@ -62,14 +62,14 @@ const PROJECTS = {
       'Configured with modular C++ headers and CMake.'
     ],
     stack: ['C++', 'OOP', 'CMake', 'System Design'],
-    repoUrl: 'https://github.com/prateekgdev/smart-parking-system-oops'
+    repoUrl: 'https://github.com/prateekkgdev/smart-parking-system-oops'
   }
 };
 
 const PALETTE_ITEMS = [
   { label: 'Launch CareerCraft (Live App)', meta: 'App', href: 'https://career-craft-gamma-six.vercel.app/' },
   { label: 'Visit NITJ Vortex (Live App)', meta: 'App', href: 'https://nitj-vortex-pink.vercel.app/' },
-  { label: 'Open GitHub (prateekgdev)', meta: 'Profile', href: 'https://github.com/prateekgdev' },
+  { label: 'Open GitHub (prateekkgdev)', meta: 'Profile', href: 'https://github.com/prateekkgdev' },
   { label: 'Open LinkedIn Profile', meta: 'Profile', href: 'https://www.linkedin.com/in/prateek-kumar-gupta-/' },
   { label: 'Open LeetCode (dev_prateek)', meta: 'Profile', href: 'https://leetcode.com/u/dev_prateek/' },
   { label: 'Open X / Twitter (@prateek__000)', meta: 'Social', href: 'https://x.com/prateek__000' },
