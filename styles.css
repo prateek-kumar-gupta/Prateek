@@ -946,7 +946,7 @@ button[data-failed] + .copy-tip {
   gap: 0.55rem;
 }
 
-.project-icon-actions a {
+.project-icon-actions a:not(.inspect-chip) {
   display: inline-grid;
   place-items: center;
   min-inline-size: 28px;
@@ -955,12 +955,14 @@ button[data-failed] + .copy-tip {
   transition: color 0.15s ease, transform 0.15s ease;
 }
 
-.project-icon-actions a:hover {
+.project-icon-actions a:not(.inspect-chip):hover {
   color: var(--emerald);
   transform: translateY(-2px);
 }
 
 .inspect-chip {
+  display: inline-flex;
+  align-items: center;
   padding: 0.2rem 0.55rem;
   border: 1px solid var(--line);
   background: transparent;
@@ -968,6 +970,7 @@ button[data-failed] + .copy-tip {
   font-family: var(--font-mono);
   font-size: 0.74rem;
   font-weight: 600;
+  text-decoration: none;
   cursor: pointer;
 }
 

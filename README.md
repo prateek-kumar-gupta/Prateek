@@ -5,6 +5,7 @@ Interactive developer profile hub for **Prateek Kumar Gupta**, built with semant
 ## Profiles & Live Web Apps
 
 - **CareerCraft:** https://career-craft-gamma-six.vercel.app/
+- **CareerCraft Agensi Skill:** https://www.agensi.io/skills/careercraft-interview-prep-ats-resume
 - **NITJ Vortex:** https://nitj-vortex-pink.vercel.app/
 - **Semantic Word Game:** https://word-guessing-game9.streamlit.app/
 - **GitHub:** https://github.com/prateekkgdev

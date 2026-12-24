@@ -12,6 +12,7 @@ const PROJECTS = {
     ],
     stack: ['React', 'Vite', 'SCSS', 'Node.js', 'Express', 'MongoDB', 'Firebase Auth', '@google/genai'],
     liveUrl: 'https://career-craft-gamma-six.vercel.app/',
+    skillUrl: 'https://www.agensi.io/skills/careercraft-interview-prep-ats-resume',
     repoUrl: 'https://github.com/prateekkgdev/genai-resume-builder'
   },
   vortex: {
@@ -69,6 +70,7 @@ const PROJECTS = {
 
 const PALETTE_ITEMS = [
   { label: 'Launch CareerCraft (Live App)', meta: 'App', href: 'https://career-craft-gamma-six.vercel.app/' },
+  { label: 'CareerCraft Skill on Agensi', meta: 'Skill', href: 'https://www.agensi.io/skills/careercraft-interview-prep-ats-resume' },
   { label: 'Visit NITJ Vortex (Live App)', meta: 'App', href: 'https://nitj-vortex-pink.vercel.app/' },
   { label: 'Play Semantic Word Game (Live App)', meta: 'App', href: 'https://word-guessing-game9.streamlit.app/' },
   { label: 'Open GitHub (prateekkgdev)', meta: 'Profile', href: 'https://github.com/prateekkgdev' },
@@ -342,6 +344,15 @@ function openProjectModal(key) {
     repoLink.className = 'sharp-btn sharp-btn-outline sharp-btn-sm';
     repoLink.textContent = 'View on GitHub';
     projectFooter.append(repoLink);
+  }
+  if (data.skillUrl) {
+    const skillLink = document.createElement('a');
+    skillLink.href = data.skillUrl;
+    skillLink.target = '_blank';
+    skillLink.rel = 'noopener noreferrer';
+    skillLink.className = 'sharp-btn sharp-btn-outline sharp-btn-sm';
+    skillLink.textContent = 'Agensi Skill';
+    projectFooter.append(skillLink);
   }
   if (data.liveUrl) {
     const liveLink = document.createElement('a');
